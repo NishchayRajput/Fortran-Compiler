@@ -1,0 +1,210 @@
+# Assignment 3
+
+
+## How to run
+1. Change the permission to run the script file : **chmod +x run.sh**  
+2. Now run the script file run.sh : **./run.sh**
+3. **./a.out**
+
+## Assumption for the compiler
+1. Basic Layout
+> program hello
+>
+> <----Code---->
+>
+> end program hello
+
+2. Identifiers
+- **Alpha-numeric**
+- **Cannot start with a number**
+3. Data Types
+    - **Primitive Data Type**
+        - Integer
+        - Real
+        - Character
+        - Complex
+        - Logical
+        > ***Syntax***
+        >
+        > data_type :: identtifier
+        >
+        >***output***
+        >
+        > identifier.type = data_type
+    - **Derived Data Type**
+        - type
+        > ***Syntax***
+        >
+        > type :: name
+        >
+        > <-----Define you type---->
+        >
+        > end type
+        >
+        >
+        >-----
+            > ***Declaration***
+            >  
+            > type(name) :: dd1
+            >
+            > ***output***
+            >
+            > dd1.type = type(name)
+           
+
+4. Constants
+    - Integer
+    > Example : 1, 11, 542,... etc. {Considering only Positive Integers}
+    - Float
+    > Example : 1.123, 356.12, 14.9,... etc.  {Considering only Positive Integers}
+    - String
+    > Example : "Hello, this is the string-1", "Hello this is string-2",... etc.
+    - Character Literals
+    > Example : 'c','a','d'',... etc.
+
+5. Operators
+    - Airthmetic Operators
+    > +,-,/,*,**,%... etc
+    - Conditional Operators
+    > \>,<,>=,<=... etc
+    - Logical Operators
+    > .and. , .or. ...etc
+6. Statements
+    - Simple statements
+    > ***Syntax***
+    >
+    > integer :: n {variable declaration}
+    >
+    > integer :: n(1, 2) {2D array}
+    >
+    > norm = 2 * a \*\* b / c + 1 {Airthmetic Statement}
+    >
+    >***output***
+    >
+    > t1= 2**a
+    >
+    > t2 = 2*t1
+    >
+    > t3 = c+1
+    >
+    > t4 = t2/t4
+    >
+    > norm = t4
+    >
+    >---
+    > **print \*,** content1 , content 2, content3, ... etc. {Must start with "**print \*,**"}
+   
+    - Conrol Flow Statements
+        - If
+        > if (expression) then
+        >
+        > end if
+        >
+        >***output***
+        >
+        > if (<expression>) goto__
+        >
+        >---
+        - If else
+        > if(expression) then
+        >
+        > <------code------>
+        >
+        >
+        >else if(expression) then
+        >
+        > <------code------>
+        >
+        >end if
+        >
+        - If else-if else
+        > if (expression) then
+        >
+        > <------code------>
+        >
+        > else if(expression) then
+        >
+        > <------code------>
+        >
+        > else
+        >
+        > <------code------>
+        >
+        > end if
+        - Switch Case
+    > select case (expression)
+    >      
+    >  case(value)
+    >
+    > <------code------>
+    >
+    > case default
+    >
+    > <------code------>
+    >
+    > end select
+    >
+         - -------------------***All above mentioned can be nested***-------------------
+    - Loops
+        - Do
+        > do start , end , increament/decreament
+        >
+        > <----------code--------->
+        >
+        >
+        > end do
+        - Do while
+        > do while(expression)
+        >
+        > <---------code--------->
+        >
+        > end do
+
+        - -------------------***All above mentioned can be nested***-------------------
+7. Functions
+    - Function
+    > function name(arguments) resutl(output)
+    >
+    > <--------code------------>
+    >
+    > end function name
+    >
+    >----------
+        >calling function
+        >
+        >name(arguments)
+        >
+    - Subroutines
+    >subroutine name(arguments)
+    >
+    > <----------code---------->
+    >
+    > end subroutine name
+    >
+    >----------
+        >calling subroutine
+        >
+        > **call** name(arguments)          { must be invoke using ***call*** }
+        >
+8. Comments
+     - Single Line Comments
+        - Must start from a new line
+        > must start from => ***!***
+        >
+        > Example  : ! hello this is single line comments
+     - Multi Line Comments
+        - Not exist in Fortran
+9. Notes
+    - Assume some general things like
+        - Print statement would not be used globally
+        - function call will not be globally
+        - Condition statements, Loops and some other things as well will not be used globally
+       
+
+
+### Reference
+
+1. https://www.geeksforgeeks.org/yacc-program-to-recognize-strings-of-anb-n5/?ref=ml_lbp
+2. https://fortran-lang.org/learn/quickstart/operators_control_flow/
+3. https://cse.iitkgp.ac.in/~bivasm/notes/LexAndYaccTutorial.pdf
+4. https://github.com/knockcat/Compiler-Design

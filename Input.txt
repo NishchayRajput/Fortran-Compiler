@@ -1,0 +1,21 @@
+program fibonacci
+    implicit none
+    
+    integer :: n, n1, n2, next, i
+    
+    n1 = 0
+    n2 = 1
+    
+    print *, "Fibonacci series up to 6 numbers:"
+    print *, n1
+    print *, n2
+    
+    do i = 3, 6
+        next = n1 + n2
+        print *, next
+        n1 = n2
+        n2 = next
+    end do
+    
+end program fibonacci
+
